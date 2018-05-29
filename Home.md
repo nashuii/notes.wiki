@@ -1,0 +1,1 @@
+创建指定版本的虚拟环境： `virtualenv --python=/usr/bin/python3.5 seqenv`
