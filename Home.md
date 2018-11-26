@@ -7,3 +7,19 @@
 # Python
 ### requests
 发送文件并自定义命名： `requests.post(upload_url, files={'file': (file_name, file_data)})`
+
+# MySQL
+**修改mysql字符集编码：**
+
+`vim /etc/mysql/my.cnf`
+```
+[mysqld]
+default-character-set = utf8
+character_set_server = utf8
+
+[mysql]
+default-character-set = utf8
+
+[client]
+default-character-set = utf8
+```
