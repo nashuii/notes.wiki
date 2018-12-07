@@ -27,14 +27,22 @@ default-character-set = utf8
 ```
 **错误 Access denied for user 'noe'@'localhost' (using password: NO)：**
 
-`sudo vim /etc/mysql/debian.cnf` 获取用户名和密码
+1.获取用户名和密码 `sudo vim /etc/mysql/debian.cnf`
 
-利用debian的用户名和密码登录mysql
+2.利用debian的用户名和密码登录mysql
 
-查看user表的数据 `select Host, User, Password from mysql.user;`
+3.查看user表的数据 `select Host, User, Password from mysql.user;`
 
-5.7后user表没有password字段 `select user, host, authentication_string from mysql.user;`
+4.mysql5.7后user表没有password字段 `select user, host, authentication_string from mysql.user;`
 
-修改密码类型和密码 `update user set authentication_string=password("123456"), plugin='mysql_native_password' where user='root';`
+5.修改密码类型和密码 `update user set authentication_string=password("123456"), plugin='mysql_native_password' where user='root';`
+
+6.如果修改密码失败，可能是安全等级过高， `SHOW VARIABLES LIKE 'validate_password%';` 查看密码策略。
+
+7.降低权限 `set global validate_password_policy=LOW;`
+
+8.设置密码长度 `set global validate_password_length=6;`
+
+9.再修改密码 `ALTER USER 'root'@'localhost' IDENTIFIED BY '123456';`
 
 
