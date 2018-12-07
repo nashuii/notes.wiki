@@ -25,3 +25,16 @@ default-character-set = utf8
 [client]
 default-character-set = utf8
 ```
+**错误 Access denied for user 'noe'@'localhost' (using password: NO)：**
+
+`sudo vim /etc/mysql/debian.cnf` 获取用户名和密码
+
+利用debian的用户名和密码登录mysql
+
+查看user表的数据 `select Host, User, Password from mysql.user;`
+
+5.7后user表没有password字段 `select user, host, authentication_string from mysql.user;`
+
+修改密码类型和密码 `update user set authentication_string=password("123456"), plugin='mysql_native_password' where user='root';`
+
+
