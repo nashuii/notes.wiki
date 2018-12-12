@@ -31,11 +31,11 @@ default-character-set = utf8
 
 2.利用debian的用户名和密码登录 `mysql -udebian-sys-maint -p`
 
-3.查看user表的数据 `select Host, User, Password from mysql.user;`
+3.查看user表的数据 `select Host, User, Plugin, Password from mysql.user;`
 
-4.mysql5.7后user表没有password字段 `select user, host, authentication_string from mysql.user;`
+4.mysql5.7后user表没有password字段 `select user, host, Plugin, authentication_string from mysql.user;`
 
-5.修改密码类型和密码 `update user set authentication_string=password("123456"), plugin='mysql_native_password' where user='root';`
+5.修改密码类型和密码 `update mysql.user set authentication_string=password("123456"), Plugin='mysql_native_password' where user='root';`
 
 6.如果修改密码失败，可能是安全等级过高， `SHOW VARIABLES LIKE 'validate_password%';` 查看密码策略。
 
@@ -45,4 +45,4 @@ default-character-set = utf8
 
 9.再修改密码 `ALTER USER 'root'@'localhost' IDENTIFIED BY '123456';`
 
-10. `flush privileges;`
+10.刷新系统权限相关表 `flush privileges;`
