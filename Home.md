@@ -29,7 +29,7 @@ default-character-set = utf8
 
 1.获取用户名和密码 `sudo vim /etc/mysql/debian.cnf`
 
-2.利用debian的用户名和密码登录mysql
+2.利用debian的用户名和密码登录 `mysql -udebian-sys-maint -p`
 
 3.查看user表的数据 `select Host, User, Password from mysql.user;`
 
