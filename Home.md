@@ -45,4 +45,4 @@ default-character-set = utf8
 
 9.再修改密码 `ALTER USER 'root'@'localhost' IDENTIFIED BY '123456';`
 
-
+10. `flush privileges;`
