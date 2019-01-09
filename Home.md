@@ -10,6 +10,11 @@
 ### requests
 发送文件并自定义命名： `requests.post(upload_url, files={'file': (file_name, file_data)})`
 
+# AngularJs
+### date过滤器
+`{{ time | date : 'yyyy-MM-dd HH:mm:ss' }}`
+HH是24小时制，hh是12小时制
+
 # MySQL
 **修改mysql字符集编码：**
 
