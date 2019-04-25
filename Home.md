@@ -3,6 +3,8 @@
 
 查看端口占用： `lsof -i:8000`
 
+从远程下载文件： `scp -r username@192.168.0.1:/home/username/remotefile.txt .`
+
 # Git
 删除工作区的新增文件和文件夹：`git clean -fd`
 
