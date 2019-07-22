@@ -11,6 +11,13 @@
 # Python
 ### requests
 发送文件并自定义命名： `requests.post(upload_url, files={'file': (file_name, file_data)})`
+### datetime
+去掉datetime输出的字符串中带0开头的数字: 
+
+```
+datetime(2019, 7, 22).strftime('%-m月%-d日')
+>>>7月22日
+```
 
 # AngularJs
 ### date过滤器
