@@ -18,6 +18,9 @@
 datetime(2019, 7, 22).strftime('%-m月%-d日')
 >>>7月22日
 ```
+### Error
+#### OSError: mysql_config not found
+`sudo apt-get install libmysqlclient-dev`
 
 # AngularJs
 ### date过滤器
