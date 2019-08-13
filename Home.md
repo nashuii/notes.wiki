@@ -60,6 +60,10 @@ trusted-host = https://pypi.tuna.tsinghua.edu.cn
 #### OSError: mysql_config not found
 `sudo apt-get install libmysqlclient-dev`
 
+#### Modules/errors.h:8:18: fatal error: lber.h: 没有那个文件或目录
+`sudo apt-get install libldap2-dev`
+`sudo apt-get install libsasl2-dev`
+
 
 # AngularJs
 ### date过滤器
