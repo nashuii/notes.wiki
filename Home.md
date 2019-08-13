@@ -24,31 +24,55 @@ Terminal = False
 ```
 添加到快捷启动拦： `sudo cp pycharm.desktop /usr/share/applications/`
 
+---
+
 # Git
 删除工作区的新增文件和文件夹：`git clean -fd`
+
+---
 
 # Python
 ### requests
 发送文件并自定义命名： `requests.post(upload_url, files={'file': (file_name, file_data)})`
 ### datetime
 去掉datetime输出的字符串中带0开头的数字: 
-
 ```
 datetime(2019, 7, 22).strftime('%-m月%-d日')
 >>>7月22日
 ```
+### 修改pip源
+添加或修改文件： `~/.pip/pip,conf`
+
+内容：
+```
+[global]
+index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+[install]
+trusted-host = https://pypi.tuna.tsinghua.edu.cn
+```
+常用镜像：
+
+* 阿里云 http://mirrors.aliyun.com/pypi/simple/
+* 豆瓣http://pypi.douban.com/simple/
+* 清华大学 https://pypi.tuna.tsinghua.edu.cn/simple/
+* 中国科学技术大学 http://pypi.mirrors.ustc.edu.cn/simple/
+* 华中科技大学 http://pypi.hustunique.com/
+
 ### Error
 #### OSError: mysql_config not found
 `sudo apt-get install libmysqlclient-dev`
+
+---
 
 # AngularJs
 ### date过滤器
 `{{ time | date : 'yyyy-MM-dd HH:mm:ss' }}`
 HH是24小时制，hh是12小时制
 
+---
+
 # MySQL
 **修改mysql字符集编码：**
-
 `vim /etc/mysql/my.cnf`
 ```
 [mysqld]
