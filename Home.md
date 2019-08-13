@@ -24,12 +24,10 @@ Terminal = False
 ```
 添加到快捷启动拦： `sudo cp pycharm.desktop /usr/share/applications/`
 
----
 
 # Git
 删除工作区的新增文件和文件夹：`git clean -fd`
 
----
 
 # Python
 ### requests
@@ -62,14 +60,12 @@ trusted-host = https://pypi.tuna.tsinghua.edu.cn
 #### OSError: mysql_config not found
 `sudo apt-get install libmysqlclient-dev`
 
----
 
 # AngularJs
 ### date过滤器
 `{{ time | date : 'yyyy-MM-dd HH:mm:ss' }}`
 HH是24小时制，hh是12小时制
 
----
 
 # MySQL
 **修改mysql字符集编码：**
