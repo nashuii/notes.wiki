@@ -5,6 +5,25 @@
 
 从远程下载文件： `scp -r username@192.168.0.1:/home/username/remotefile.txt .`
 
+查看软件包的可选版本： `sudo apt-cache madison <soft_name>`
+
+安装制定版本： `sudo apt-get install <soft_name>=<version_num>`
+
+### 创建快捷方式
+
+添加软件到桌面： 创建文件`~/桌面/<soft_name>.desktop`
+
+文件内容：
+```
+[Desktop Entry]
+Name = PyCharm
+Type = Application
+Exec = /home/ljc/pycharm/bin/pycharm.sh
+Icon = /home/ljc/pycharm/bin/pycharm.png
+Terminal = False
+```
+添加到快捷启动拦： `sudo cp pycharm.desktop /usr/share/applications/`
+
 # Git
 删除工作区的新增文件和文件夹：`git clean -fd`
 
