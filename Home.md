@@ -108,3 +108,9 @@ default-character-set = utf8
 9.再修改密码 `ALTER USER 'root'@'localhost' IDENTIFIED BY '123456';`
 
 10.刷新系统权限相关表 `flush privileges;`
+
+**导出导入**
+
+`mysqldump -uroot -p123456 <database> <table> --where "id=123" --no-create-info --skip-add-locks > tmp.sql`
+
+`mysql -uroot -p123456 <database> < tmp.sql`
