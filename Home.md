@@ -74,6 +74,18 @@ HH是24小时制，hh是12小时制
 
 
 # MySQL
+**远程连接权限**
+
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%'IDENTIFIED BY '123456' WITH GRANT OPTION;`
+
+`flush privileges;`
+
+修改文件：`/etc/mysql/mysql.conf.d/mysqld.cnf`
+
+`bind-address = 0.0.0.0`
+
+重启：`service mysql restart`
+
 **修改mysql字符集编码：**
 `vim /etc/mysql/my.cnf`
 ```
