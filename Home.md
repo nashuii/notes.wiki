@@ -9,6 +9,8 @@
 
 安装制定版本： `sudo apt-get install <soft_name>=<version_num>`
 
+执行远程命令时不断开： `nohup cmd &` `setsid cmd`
+
 ### 创建快捷方式
 
 添加软件到桌面： 创建文件`~/桌面/<soft_name>.desktop`
@@ -38,6 +40,8 @@ Terminal = False
 datetime(2019, 7, 22).strftime('%-m月%-d日')
 >>>7月22日
 ```
+### sys
+获取参数 `sys.argv[0]`，注意：如果参数带有特殊符号，在命令行里面要加""
 ### 修改pip源
 添加或修改文件： `~/.pip/pip,conf`
 
