@@ -11,6 +11,8 @@
 
 执行远程命令时不断开： `nohup cmd &` `setsid cmd`
 
+linux执行sh脚本报错：$’\r’: 未找到命令： `vim a.sh` `:set fileformat=unix`
+
 ### 创建快捷方式
 
 添加软件到桌面： 创建文件`~/桌面/<soft_name>.desktop`
